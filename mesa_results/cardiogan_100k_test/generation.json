@@ -1,0 +1,11 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/mesa_results/cardiogan_100k/final.pt",
+  "checkpoint_sha256": "b37ea5a11b270b57f714e7218b81d2f12aa6e88d6e1eb48dd35bdbf810d8ae8e",
+  "training_step": 100000,
+  "dataset_root": "/root/mesa_sleep/ppg2ecg",
+  "test_count": 613756,
+  "target_indices": "/root/personal_ppg2ecg/mesa_results/cardiogan_100k_test/target_indices.npy",
+  "sampling_rate": 125,
+  "sample_length": 1250,
+  "sampling_method": "single deterministic generator output"
+}

@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/mesa_results/rddm_100k/last.pt",
+  "sampling_steps": 10,
+  "seed": 42,
+  "shape": [
+    613756,
+    1250,
+    1
+  ]
+}

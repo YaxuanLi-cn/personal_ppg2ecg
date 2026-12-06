@@ -1,0 +1,3 @@
+This preliminary RDDM output is retained for audit and excluded from comparison.
+The sampler used sqrt(beta_t) instead of beta_t in the epsilon correction term.
+The same 100k checkpoint was re-sampled with the corrected reverse step.

@@ -1,0 +1,19 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/mesa_results/clepgan/best.pt",
+  "sha256": "cdaa74da73b30a119dc30ccd8a8fa3019e62d9b771fbd734d777bb5d151a5bbd",
+  "training_step": 18000,
+  "validation": {
+    "MAE": 0.5318128502954631,
+    "RMSE": 0.9677221184492486
+  },
+  "selection": {
+    "criterion": "validation MAE + RMSE",
+    "test_used": false,
+    "train_indices": 5247575,
+    "validation_indices": 2048,
+    "seed": 42
+  },
+  "test_count": 613756,
+  "sampling_rate": 125,
+  "sample_length": 1250
+}

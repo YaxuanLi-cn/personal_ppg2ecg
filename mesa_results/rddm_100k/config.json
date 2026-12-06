@@ -1,0 +1,18 @@
+{
+  "data_dir": "/root/mesa_sleep/ppg2ecg",
+  "output": "/root/personal_ppg2ecg/mesa_results/rddm_100k",
+  "steps": 100000,
+  "batch_size": 64,
+  "workers": 4,
+  "lr": 0.0002,
+  "ema_decay": 0.999,
+  "save_every": 10000,
+  "log_every": 100,
+  "width": 64,
+  "time_dim": 128,
+  "roi_width": 32,
+  "lambda1": 100.0,
+  "lambda2": 1.0,
+  "max_samples": null,
+  "seed": 42
+}

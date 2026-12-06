@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "MAE": 0.7085276126850315,
+    "RMSE": 1.1190109535998418,
+    "FD": 127.4976740436022,
+    "MAE_hr_paired": 23.975625907985677,
+    "MAE_hr_group": 22.51717960084183,
+    "MAE_hr_paired_valid": 612943,
+    "MAE_hr_paired_coverage": 0.9986753693650245
+  },
+  "samples_dir": "/root/personal_ppg2ecg/mesa_results/clepgan_50k_test",
+  "samples": 613756,
+  "sampling_rate": 125,
+  "normalize": true,
+  "seed": 42,
+  "fd": {
+    "pca_dim": 64,
+    "eps": 0.0001,
+    "n_trials": 3,
+    "std": 0.11597035814519319
+  },
+  "heart_rate_diagnostics": {
+    "real_nonpositive": 485,
+    "fake_nonpositive": 440,
+    "real_nan": 0,
+    "fake_nan": 0
+  },
+  "protocol": "ECG cleaning uses the requested sampling rate for real and generated signals; paired HR error uses finite positive BPM pairs and reports coverage",
+  "seconds": 574.8130180384032
+}

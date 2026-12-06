@@ -1,0 +1,21 @@
+{
+  "data_dir": "/root/mesa_sleep/ppg2ecg",
+  "output": "/root/personal_ppg2ecg/mesa_results/cardioflow_100k",
+  "steps": 100000,
+  "batch_size": 64,
+  "workers": 4,
+  "lr": 0.0002,
+  "weight_decay": 0.0001,
+  "ema_decay": 0.999,
+  "grad_clip": 1.0,
+  "save_every": 10000,
+  "log_every": 100,
+  "width": 64,
+  "time_dim": 128,
+  "peak_weight": 4.0,
+  "ppg_peak_weight": 1.0,
+  "seed": 42,
+  "device": "auto",
+  "max_samples": null,
+  "resume": false
+}

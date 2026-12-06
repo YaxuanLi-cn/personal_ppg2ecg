@@ -1,0 +1,13 @@
+train samples=5523763 unit_length=1250 task_mode=translation
+/root/personal_ppg2ecg/baseline/UniCardio/base_model/diffusion_model_no_compress_final.py:22: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  return nn.TransformerEncoder(encoder_layer, num_layers=layers)
+params=9.85M
+step 25 loss 3.7633 lr 1.00e-03 elapsed 0.01h
+step 50 loss 0.9947 lr 1.00e-04 elapsed 0.01h
+step 75 loss 0.8783 lr 1.00e-04 elapsed 0.02h
+step 100 loss 0.8914 lr 1.00e-04 elapsed 0.02h
+step 125 loss 0.8372 lr 1.00e-04 elapsed 0.03h
+step 150 loss 0.7830 lr 1.00e-05 elapsed 0.03h
+step 175 loss 0.7596 lr 1.00e-05 elapsed 0.04h
+step 200 loss 0.8020 lr 1.00e-05 elapsed 0.04h
+done at step 200, 0.04h

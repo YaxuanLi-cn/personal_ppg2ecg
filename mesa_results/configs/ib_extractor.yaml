@@ -1,0 +1,15 @@
+train:
+  lr: 2.0e-05
+  batch_size: 512
+  total_iterations: 10000
+  save_interval: 10000
+  log_interval: 100
+  num_workers: 8
+  pin_memory: true
+data:
+  train_dir: /root/mesa_sleep/ppg2ecg
+  dataset: MESA Sleep
+model:
+  embed_dim: 256
+  in_channel: 32
+  num_layers: 3

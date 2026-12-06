@@ -1,0 +1,25 @@
+/root/personal_ppg2ecg/baseline/UniCardio/base_model/diffusion_model_no_compress_final.py:22: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  return nn.TransformerEncoder(encoder_layer, num_layers=layers)
+loaded /root/personal_ppg2ecg/mesa_results/unicardio_50k/checkpoints/last.pt (step 30000), N=2048
+Traceback (most recent call last):
+  File "/root/personal_ppg2ecg/baseline/UniCardio/ppg2ecg/sample.py", line 146, in <module>
+    main()
+  File "/root/personal_ppg2ecg/baseline/UniCardio/ppg2ecg/sample.py", line 103, in main
+    out = model.generate(obs, n_samples=args.n_samples, model_flag="02",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/personal_ppg2ecg/baseline/UniCardio/base_model/diffusion_model_no_compress_final.py", line 1216, in generate
+    imputed_samples = self.one_condition_DDIM_imputation(observed_data, n_samples, sample_steps, model_flag, borrow_mode, ratio)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/personal_ppg2ecg/baseline/UniCardio/base_model/diffusion_model_no_compress_final.py", line 873, in one_condition_DDIM_imputation
+    noise_predicted = self.diffmodel(noisy_data, torch.tensor([t]).to(self.device), mask.to(self.device), mode = int(model_flag[1]), borrow_mode = borrow_mode)/ratio
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/ppg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/ppg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/personal_ppg2ecg/baseline/UniCardio/base_model/diffusion_model_no_compress_final.py", line 181, in forward
+    x = torch.sum(torch.stack(skip), dim=0) / math.sqrt(len(self.residual_layers))
+                  ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.87 GiB. GPU 0 has a total capacity of 31.36 GiB of which 5.77 GiB is free. Including non-PyTorch memory, this process has 25.58 GiB memory in use. Of the allocated memory 16.74 GiB is allocated by PyTorch, and 8.26 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

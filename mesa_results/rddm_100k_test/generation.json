@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/mesa_results/rddm_100k/last.pt",
+  "sampling_steps": 10,
+  "sampler": "official_rddm_reverse_process",
+  "epsilon_correction": "beta_t / sqrt(1 - alpha_bar_t)",
+  "seed": 42,
+  "shape": [
+    613756,
+    1250,
+    1
+  ]
+}

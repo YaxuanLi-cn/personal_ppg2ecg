@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "MAE": 0.4142389157846187,
+    "RMSE": 0.7387575477812875,
+    "FD": 1.2541789784573514,
+    "MAE_hr_paired": 3.3937588629864677,
+    "MAE_hr_group": 1.1934217091367856,
+    "MAE_hr_paired_valid": 613231,
+    "MAE_hr_paired_coverage": 0.9991446112135768
+  },
+  "samples_dir": "/root/personal_ppg2ecg/mesa_results/pspflow_test",
+  "samples": 613756,
+  "sampling_rate": 125,
+  "normalize": true,
+  "seed": 42,
+  "fd": {
+    "pca_dim": 64,
+    "eps": 0.0001,
+    "n_trials": 3,
+    "std": 0.006559503182711827
+  },
+  "heart_rate_diagnostics": {
+    "real_nonpositive": 485,
+    "fake_nonpositive": 230,
+    "real_nan": 0,
+    "fake_nan": 0
+  },
+  "protocol": "ECG cleaning uses the requested sampling rate for real and generated signals; paired HR error uses finite positive BPM pairs and reports coverage",
+  "seconds": 531.4564093747176
+}

@@ -1,0 +1,91 @@
+
+===== /root/personal_ppg2ecg/mesa_results/cardioflow_test =====
+GT shape (613756, 1250, 1) | Fake shape (613756, 1250, 1)
+Heart-rate extraction: 10240/613756
+Heart-rate extraction: 20480/613756
+Heart-rate extraction: 30720/613756
+Heart-rate extraction: 40960/613756
+Heart-rate extraction: 51200/613756
+Heart-rate extraction: 61440/613756
+Heart-rate extraction: 71680/613756
+Heart-rate extraction: 81920/613756
+Heart-rate extraction: 92160/613756
+Heart-rate extraction: 102400/613756
+Heart-rate extraction: 112640/613756
+Heart-rate extraction: 122880/613756
+Heart-rate extraction: 133120/613756
+Heart-rate extraction: 143360/613756
+Heart-rate extraction: 153600/613756
+Heart-rate extraction: 163840/613756
+Heart-rate extraction: 174080/613756
+Heart-rate extraction: 184320/613756
+Heart-rate extraction: 194560/613756
+Heart-rate extraction: 204800/613756
+Heart-rate extraction: 215040/613756
+Heart-rate extraction: 225280/613756
+Heart-rate extraction: 235520/613756
+Heart-rate extraction: 245760/613756
+Heart-rate extraction: 256000/613756
+Heart-rate extraction: 266240/613756
+Heart-rate extraction: 276480/613756
+Heart-rate extraction: 286720/613756
+Heart-rate extraction: 296960/613756
+Heart-rate extraction: 307200/613756
+Heart-rate extraction: 317440/613756
+Heart-rate extraction: 327680/613756
+Heart-rate extraction: 337920/613756
+Heart-rate extraction: 348160/613756
+Heart-rate extraction: 358400/613756
+Heart-rate extraction: 368640/613756
+Heart-rate extraction: 378880/613756
+Heart-rate extraction: 389120/613756
+Heart-rate extraction: 399360/613756
+Heart-rate extraction: 409600/613756
+Heart-rate extraction: 419840/613756
+Heart-rate extraction: 430080/613756
+Heart-rate extraction: 440320/613756
+Heart-rate extraction: 450560/613756
+Heart-rate extraction: 460800/613756
+Heart-rate extraction: 471040/613756
+Heart-rate extraction: 481280/613756
+Heart-rate extraction: 491520/613756
+Heart-rate extraction: 501760/613756
+Heart-rate extraction: 512000/613756
+Heart-rate extraction: 522240/613756
+Heart-rate extraction: 532480/613756
+Heart-rate extraction: 542720/613756
+Heart-rate extraction: 552960/613756
+Heart-rate extraction: 563200/613756
+Heart-rate extraction: 573440/613756
+Heart-rate extraction: 583680/613756
+Heart-rate extraction: 593920/613756
+Heart-rate extraction: 604160/613756
+Heart-rate extraction: 613756/613756
+{
+  "metrics": {
+    "MAE": 0.5873489860313196,
+    "RMSE": 1.0083590590492473,
+    "FD": 6.218063994699833,
+    "MAE_hr_paired": 3.272834809757567,
+    "MAE_hr_group": 0.32178424848284237
+  },
+  "samples_dir": "/root/personal_ppg2ecg/mesa_results/cardioflow_test",
+  "samples": 613756,
+  "sampling_rate": 125,
+  "normalize": true,
+  "seed": 42,
+  "fd": {
+    "pca_dim": 64,
+    "eps": 0.0001,
+    "n_trials": 3,
+    "std": 0.014170138710968902
+  },
+  "heart_rate_diagnostics": {
+    "real_nonpositive": 595,
+    "fake_nonpositive": 281,
+    "real_nan": 0,
+    "fake_nan": 0
+  },
+  "protocol": "v0/v1 legacy: fake-only cleaning at 128 Hz; paired excludes NaN only; group separately excludes nonpositive BPM",
+  "seconds": 502.7640581219457
+}

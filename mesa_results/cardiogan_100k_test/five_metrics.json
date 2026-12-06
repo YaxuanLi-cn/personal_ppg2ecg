@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "MAE": 0.9672492607943387,
+    "RMSE": 1.4272855398662911,
+    "FD": 1523.5182247038686,
+    "MAE_hr_paired": 12.891168143277845,
+    "MAE_hr_group": 1.5867230427086412,
+    "MAE_hr_paired_valid": 613271,
+    "MAE_hr_paired_coverage": 0.9992097836925423
+  },
+  "samples_dir": "/root/personal_ppg2ecg/mesa_results/cardiogan_100k_test",
+  "samples": 613756,
+  "sampling_rate": 125,
+  "normalize": true,
+  "seed": 42,
+  "fd": {
+    "pca_dim": 64,
+    "eps": 0.0001,
+    "n_trials": 3,
+    "std": 0.25800162844469815
+  },
+  "heart_rate_diagnostics": {
+    "real_nonpositive": 485,
+    "fake_nonpositive": 0,
+    "real_nan": 0,
+    "fake_nan": 0
+  },
+  "protocol": "ECG cleaning uses the requested sampling rate for real and generated signals; paired HR error uses finite positive BPM pairs and reports coverage",
+  "seconds": 583.2611566660926
+}

@@ -1,0 +1,14 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/mesa_results/unicardio_50k/checkpoints/final.pt",
+  "checkpoint_sha256": "3e91dd794360bc618227c244cc5feb0fd490c06c4cd33101aa9f35b06f755460",
+  "training_step": 50000,
+  "dataset_root": "/root/mesa_sleep/ppg2ecg",
+  "test_count": 153439,
+  "target_indices": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_02/subset_indices.npy",
+  "sampling_rate": 125,
+  "sample_length": 1250,
+  "ddim": true,
+  "sampling_steps": 6,
+  "n_samples": 1,
+  "seed": 2000048
+}

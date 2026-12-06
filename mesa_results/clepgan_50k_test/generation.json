@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/mesa_results/clepgan/best.pt",
+  "checkpoint_sha256": "cdaa74da73b30a119dc30ccd8a8fa3019e62d9b771fbd734d777bb5d151a5bbd",
+  "training_step": 18000,
+  "dataset_root": "/root/mesa_sleep/ppg2ecg",
+  "test_count": 613756,
+  "target_indices": "/root/personal_ppg2ecg/mesa_results/clepgan_50k_test/target_indices.npy",
+  "sampling_rate": 125,
+  "sample_length": 1250,
+  "batch_size": 128,
+  "sampling_method": "deterministic generator output"
+}

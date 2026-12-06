@@ -1,0 +1,43 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/mesa_results/unicardio_50k/checkpoints/final.pt",
+  "checkpoint_sha256": "3e91dd794360bc618227c244cc5feb0fd490c06c4cd33101aa9f35b06f755460",
+  "training_step": 50000,
+  "dataset_root": "/root/mesa_sleep/ppg2ecg",
+  "test_count": 613756,
+  "target_indices": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_test/target_indices.npy",
+  "sampling_rate": 125,
+  "sample_length": 1250,
+  "ddim": true,
+  "sampling_steps": 6,
+  "n_samples": 1,
+  "seed": 42,
+  "seed_strategy": "base seed plus 1000003 times shard number",
+  "batch_size": 64,
+  "shards_root": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z",
+  "shards": [
+    {
+      "folder": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_00",
+      "rows": 153439,
+      "seed": 42,
+      "sample_log": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_00/sample.log"
+    },
+    {
+      "folder": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_01",
+      "rows": 153439,
+      "seed": 1000045,
+      "sample_log": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_01/sample.log"
+    },
+    {
+      "folder": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_02",
+      "rows": 153439,
+      "seed": 2000048,
+      "sample_log": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_02/sample.log"
+    },
+    {
+      "folder": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_03",
+      "rows": 153439,
+      "seed": 3000051,
+      "sample_log": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_shards/run_20261206T193108Z/part_03/sample.log"
+    }
+  ]
+}

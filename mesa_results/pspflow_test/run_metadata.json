@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/root/personal_ppg2ecg/v4/results/mesa_benchmark/stage_flow/best.pt",
+  "checkpoint_sha256": "74c482f284a5dbacea731401a4f18ea510b1e7eecc1f76f659f4f3485671f838",
+  "dataset_root": "/root/mesa_sleep/ppg2ecg",
+  "test_count": 613756,
+  "reference_protocol": "same participant, distinct window, test split only, RNG seed 42",
+  "mode": "sample",
+  "flow_steps": 8,
+  "residual_scale": 1.0
+}

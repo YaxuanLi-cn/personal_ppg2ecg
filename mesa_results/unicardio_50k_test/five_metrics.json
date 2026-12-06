@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "MAE": 1.0353258826341047,
+    "RMSE": 1.4142140410792243,
+    "FD": 101.00278927885427,
+    "MAE_hr_paired": 59.217066691706194,
+    "MAE_hr_group": 58.53799199947956,
+    "MAE_hr_paired_valid": 611685,
+    "MAE_hr_paired_coverage": 0.996625694901557
+  },
+  "samples_dir": "/root/personal_ppg2ecg/mesa_results/unicardio_50k_test",
+  "samples": 613756,
+  "sampling_rate": 125,
+  "normalize": true,
+  "seed": 42,
+  "fd": {
+    "pca_dim": 64,
+    "eps": 0.0001,
+    "n_trials": 3,
+    "std": 0.1348260136103958
+  },
+  "heart_rate_diagnostics": {
+    "real_nonpositive": 485,
+    "fake_nonpositive": 1588,
+    "real_nan": 0,
+    "fake_nan": 0
+  },
+  "protocol": "ECG cleaning uses the requested sampling rate for real and generated signals; paired HR error uses finite positive BPM pairs and reports coverage",
+  "seconds": 593.920678676106
+}

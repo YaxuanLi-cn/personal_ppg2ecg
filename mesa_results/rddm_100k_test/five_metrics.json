@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "MAE": 0.9326534506762715,
+    "RMSE": 1.2769334717267333,
+    "FD": 57.97482765203142,
+    "MAE_hr_paired": 52.50544821864195,
+    "MAE_hr_group": 52.171752052662484,
+    "MAE_hr_paired_valid": 613267,
+    "MAE_hr_paired_coverage": 0.9992032664446457
+  },
+  "samples_dir": "/root/personal_ppg2ecg/mesa_results/rddm_100k_test",
+  "samples": 613756,
+  "sampling_rate": 125,
+  "normalize": true,
+  "seed": 42,
+  "fd": {
+    "pca_dim": 64,
+    "eps": 0.0001,
+    "n_trials": 3,
+    "std": 0.07242130143184641
+  },
+  "heart_rate_diagnostics": {
+    "real_nonpositive": 485,
+    "fake_nonpositive": 24,
+    "real_nan": 0,
+    "fake_nan": 0
+  },
+  "protocol": "ECG cleaning uses the requested sampling rate for real and generated signals; paired HR error uses finite positive BPM pairs and reports coverage",
+  "seconds": 520.9545266530477
+}

@@ -1,0 +1,3 @@
+{"step": 0, "lr": 6e-07, "seconds": 1.0447340938262641, "predicted_wave": 3.580152988433838, "cross_reconstruction": 2.6965065002441406, "self_reconstruction": 2.641834259033203, "ppg_reconstruction": 1.9851603507995605, "private_supervision": 0.17916864156723022, "shared_alignment": 0.02205965481698513, "decorrelation": 0.10068342089653015, "private_variance": 0.0, "loss": 5.808509826660156}
+{"validation": {"step": 10, "mode": "mean", "MAE": 1.0066450271504992, "RMSE": 1.424239466346333, "score": 2.430884493496832, "best": true}}
+{"complete": true, "best_score": 2.430884493496832, "seconds": 3.1922334656119347}
